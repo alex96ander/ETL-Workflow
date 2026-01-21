@@ -1,0 +1,22 @@
+{
+  "column_mapping": {
+    "MobileNo": "MobileNo_s",
+    "EmailID": "EmailID_s",
+    "AccoutNo": "AccountNo_s",
+    "CustomerID": "CustomerID_i",
+    "Name": "Name_s",
+    "Age": "Age_i",
+    "DOB": "DOB_dt",
+    "AccountType": "AccountType_s",
+    "LoanType": "LoanType_s",
+    "LoanAmount": "LoanAmount_d",
+    "SendMobileNotification": "SendMobileNotification_b",
+    "PassportID_R1": "PassportID_R1_s",
+    "LoanCategory": "LoanCategory_s",
+    "EncryptedPhone": "EncryptedPhone_s",
+    "EncryptedEmailID": "EncryptedEmailID_s",
+    "EncryptedCustomerID": "EncryptedCustomerID_s",
+    "CleanPhoneNo": "CleanPhoneNo_b",
+    "EmailID_valid": "EmailID_valid_b"
+  }
+}
